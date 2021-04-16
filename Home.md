@@ -53,6 +53,28 @@ the same gene reconciliation in phyloxml:
 
 https://raw.githubusercontent.com/simonpenel/rectree2svg/9244f3136961f909fd7b33818f0a220e3f32c880/FAM000696_reconciliated_xml.svg
 
+# Default options
+            gene_internal:false [display internal node in gene trees]
+            species_internal:false [display internal node in gene trees (recphyloxml)]
+            clado_flag:true [display a cladogramme]
+            species_only_flag:false [display only the species tree (recphyloxml)]
+            real_length_flag:false [use real length branch]
+            open_browser:false [open the svg in the browser]
+            verbose:false [set log verbosity]
+            disp_gene:n=0 [if n > 0 display only the n th gene tree (recphyloxml)]
+            scale:1.0 [real length branch scale (if real_length_flag is true) ]
+            ratio:1.0 [ratio between width of species tree and gene trees (recphyloxml)]
+            rotate:true [rotate 90 degree, i.e. view as potrait]  
+
+# Default SVG configuration
+            species_color:"pink"
+            species_opacity:"0.9"
+            single_gene_color:"blue"
+            gene_opacity:"0.9"
+            species_police_color:"orange"
+            species_police_size:"12"
+            gene_police_size:"10"
+            bezier:"1"
 
 # Using the API:
 
