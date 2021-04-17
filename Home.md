@@ -7,9 +7,9 @@
 
 Read, build, displays as svg and manipulates phylogenetic trees.
 
-light_phylogeny allows to draw one or several reconciled  gene trees mapped to a species tree (recPhyloXML files), as well as a simple gene trees (phyloXML and newick files). 
+**light_phylogeny** allows to draw one or several reconciled  gene trees mapped to a species tree (recPhyloXML files), as well as a simple gene trees (phyloXML and newick files). 
 
-Trees must be rooted.
+Note: the library is intended for binary trees only.
 
 
 
@@ -22,7 +22,6 @@ Trees must be rooted.
 
 Read, build,modify and displays as svg and manipulates reconciled phylogenetic trees.
 
-Trees must be rooted.
 
 Build a svg representation of a phylogenetic reconciled (or not) tree with events (loss, duplication, speciation, transfer).
 
