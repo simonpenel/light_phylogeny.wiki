@@ -206,6 +206,13 @@ You may try the codes in the 'examples' directory:
 
 See Rust documentation : https://docs.rs/light_phylogeny/
 
+# rectree2svg software
+
+**rectree2svg** uses the library to display reconciled phylogenic trees:
+
+https://github.com/simonpenel/rectree2svg/wiki
+
+
 # recPhyloXML documentation
 
 See http://phylariane.univ-lyon1.fr/recphyloxml/
