@@ -64,6 +64,10 @@ https://raw.githubusercontent.com/simonpenel/rectree2svg/9244f3136961f909fd7b338
             scale:1.0 [real length branch scale (if real_length_flag is true) ]
             ratio:1.0 [ratio between width of species tree and gene trees (recphyloxml)]
             rotate:true [rotate 90 degree, i.e. view as potrait]  
+            thickness_flag: false [display redundant transfers as one, with an opacity according to transfer abundance. Only 1 gene tree is displayed ]
+            thickness_thresh:n=1 [with thickness_flag=true, abundance threshold for displaying a redundant transfer]
+            thickness_gene:n=1 [with thickness_flag=true, number of the gene tree to display]
+            thickness_disp_score:false [with thickness_flag=true, display the redundant transfer abundance]
 
 # Default SVG configuration
             species_color:"pink"
