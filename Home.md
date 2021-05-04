@@ -204,6 +204,11 @@ You may try the codes in the 'examples' directory:
 
     cargo run --example modify_tree
 
+    cargo run --example read_recphyloxml
+
+Read and display a reconciled tree from a recPhyloXML file:
+
+https://github.com/simonpenel/light_phylogeny/blob/master/examples/read_recphyloxml.rs
 
 # Source documentation
 
