@@ -7,7 +7,7 @@
 
 Read, build, displays as svg and manipulates phylogenetic trees.
 
-**light_phylogeny** allows to draw one or several reconciled  gene trees mapped to a species tree (recPhyloXML files). It allows as well to draw simple gene trees from phyloXML and newick files, however its main purpose is to deal with recPhyloXML reconciled trees. 
+**light_phylogeny** allows to draw one or several reconciled  gene trees mapped to a species tree (recPhyloXML files). It allows as well to draw simple gene trees from phyloXML and newick files, however its main purpose is to deal with recPhyloXML reconciled trees. Ultimately you may just want to use it to build and modify phylogenic trees. 
 
 
 Note: the library is intended for binary trees only.
