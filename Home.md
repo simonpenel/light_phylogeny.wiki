@@ -16,7 +16,11 @@ Note: the library is intended for binary trees only.
 
 
 
-![](https://raw.githubusercontent.com/simonpenel/rectree2svg/6414f14e57131a590558711b9981aca76decbcbe/tree2svg.example.svg)
+
+![](https://raw.githubusercontent.com/simonpenel/rectree2svg/684e2ecccf04408cf15815e3fb71bbeebfa19d12/tree2svg.example.svg)
+
+
+
 
 
 
