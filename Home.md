@@ -222,11 +222,12 @@ https://github.com/simonpenel/light_phylogeny/blob/master/examples/read_recphylo
 
 See Rust documentation : https://docs.rs/light_phylogeny/
 
-# rectree2svg software
+# thirdkind software
 
-**rectree2svg** uses the library to display reconciled phylogenic trees:
+**thirkind** uses the library to display reconciled phylogenic trees:
 
-https://github.com/simonpenel/rectree2svg/wiki
+https://github.com/simonpenel/thirdkind
+
 
 
 # recPhyloXML documentation
