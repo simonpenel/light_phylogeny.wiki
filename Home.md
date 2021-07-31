@@ -120,6 +120,11 @@ https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b523
             thickness_thresh:n=1 [with thickness_flag=true, abundance threshold for displaying a redundant transfer]
             thickness_gene:n=1 [with thickness_flag=true, number of the gene tree to display]
             thickness_disp_score:false [with thickness_flag=true, display the redundant transfer abundance]
+            height:1.0 [scaling svg height]
+            width:1.0 [scaling svg width]
+            support:false [display node support]
+            free_living:false [set free_living mode for species node named "FREE_LIVING"]
+            uniform:false [species nodes uniformisation]
 
 # Default SVG configuration
             species_color:"pink"
