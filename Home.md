@@ -22,6 +22,7 @@ Read, build,modify and displays as svg and manipulates reconciled phylogenetic t
 Build a svg representation of a phylogenetic reconciled (or not) tree with events (loss, duplication, speciation, transfer).
 
 Read a recphyloxml file:  create a svg representation of -for example- the  gene tree(s) and the associated species tree.
+
 Read 2 nested recphyloxml files:  create  svg representations of -for example- the  gene tree(s), the associated symbiot tree(s) and the associated host tree.
 
 Read a newick or phyloxml file: create a svg representation of the gene tree only.
