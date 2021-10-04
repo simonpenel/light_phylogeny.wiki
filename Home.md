@@ -13,16 +13,7 @@ Read, build, displays as svg and manipulates phylogenetic trees.
 Note: the library is intended for binary trees only.
 
 
-
-
-
-
 ![](https://raw.githubusercontent.com/simonpenel/rectree2svg/684e2ecccf04408cf15815e3fb71bbeebfa19d12/tree2svg.example.svg)
-
-
-
-
-
 
 
 Read, build,modify and displays as svg and manipulates reconciled phylogenetic trees.
@@ -30,7 +21,8 @@ Read, build,modify and displays as svg and manipulates reconciled phylogenetic t
 
 Build a svg representation of a phylogenetic reconciled (or not) tree with events (loss, duplication, speciation, transfer).
 
-Read a recphyloxml file:  create a svg representation of the  gene tree(s) and the associated species tree.
+Read a recphyloxml file:  create a svg representation of -for example- the  gene tree(s) and the associated species tree.
+Read 2 nested recphyloxml files:  create  svg representations of -for example- the  gene tree(s), the associated symbiot tree(s) and the associated host tree.
 
 Read a newick or phyloxml file: create a svg representation of the gene tree only.
 
