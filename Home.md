@@ -5,7 +5,7 @@
 
 # Purpose of the library
 
-Read, build, displays as svg and manipulates phylogenetic trees.
+Read, build, modify and displays as svg  phylogenetic trees.
 
 **light_phylogeny** allows to draw one or several reconciled  gene trees mapped to a species tree (recPhyloXML files). It allows as well to draw simple gene trees from phyloXML and newick files, however its main purpose is to deal with recPhyloXML reconciled trees. Ultimately you may just want to use it to build and modify phylogenic trees. 
 
@@ -16,8 +16,7 @@ Note: the library is intended for binary trees only.
 ![](https://raw.githubusercontent.com/simonpenel/rectree2svg/684e2ecccf04408cf15815e3fb71bbeebfa19d12/tree2svg.example.svg)
 
 
-Read, build,modify and displays as svg and manipulates reconciled phylogenetic trees.
-
+Some examples of use:
 
 Build a svg representation of a phylogenetic reconciled (or not) tree with events (loss, duplication, speciation, transfer).
 
@@ -25,9 +24,12 @@ Read a recphyloxml file:  create a svg representation of -for example- the  gene
 
 Read 2 nested recphyloxml files:  create  svg representations of -for example- the  gene tree(s), the associated symbiot tree(s) and the associated host tree.
 
-Read a newick or phyloxml file: create a svg representation of the gene tree only.
+Read a phylogenetic tree and modify it by adding children, removing nodes, etc.
 
-You may use light_phylogeny functions and methods to build, manipulate, modify or draw phylogenetic trees.
+Build a phylogenetic tree from your data.
+
+
+
 
 Keywords:  phylogeny, reconciled trees, phylogenetic trees
 
@@ -266,7 +268,7 @@ See Rust documentation : https://docs.rs/light_phylogeny/
 
 # thirdkind software
 
-**thirkind** uses the library to display reconciled phylogenic trees:
+**thirdkind** uses the library to display reconciled phylogenic trees, in particular nested reconciliations :
 
 https://github.com/simonpenel/thirdkind
 
