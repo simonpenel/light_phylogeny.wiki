@@ -279,7 +279,7 @@ See Rust documentation : https://docs.rs/light_phylogeny/
 
 **thirdkind** uses the library to display reconciled phylogenic trees, in particular nested reconciliations :
 
-https://github.com/simonpenel/thirdkind
+https://github.com/simonpenel/thirdkind/wiki
 
 
 
