@@ -177,74 +177,10 @@ https://github.com/simonpenel/light_phylogeny/blob/master/examples/read_recphylo
 See Rust documentation : https://docs.rs/light_phylogeny/
 
 
-# Output examples of 2-levels visualisation:
 
+# Output examples
 
-
-Single gene reconciliation with species tree:
-
-![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/74b9c84a5b2ed84ff5230fc3a52af856b9aba53d/output_examples/thirdkind_example1.svg)
-
-
-The same gene reconciliation without the species tree:
-
-![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/74b9c84a5b2ed84ff5230fc3a52af856b9aba53d/output_examples/thirdkind_example1_bis.svg)
-
-
-Multiple genes reconciliation:
-
-![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/70a7a11aa89eda61926c5cabf221f47bb44e3409/output_examples/thirdkind_example4.svg)
-
-Real length branchs:
-
-![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/b084872f02a758702e0f90543c715862729166a5/output_examples/thirdkind_real_length.svg)
-
-Dealing with  "free living" species:
-
-![Figure 5](https://raw.githubusercontent.com/simonpenel/thirdkind/9eb47ce644998164ff56cc68eb765c0c8a24d389/output_examples/thirdkind_fl_example.svg)
-
-Multiple "spTree":
-
-![Figure 6](https://raw.githubusercontent.com/simonpenel/thirdkind/79344589aa8b91a909386d22c95a01bc8c795396/output_examples/thirdkind_multspec.svg)
-
-Multiple gene trees reconciliation with redundant transfers. Display only 1 gene tree and the transfers in red with an opacity according to the abundance of the transfer:
-
-![Figure 7](https://raw.githubusercontent.com/simonpenel/thirdkind/70a7a11aa89eda61926c5cabf221f47bb44e3409/output_examples/thirdkind_example2.svg)
-
-
-# Output examples of 3-levels visualisation (with [thirdkind](https://github.com/simonpenel/thirdkind/wiki)):
-
-More details are available in the home page of  [thirdkind](https://github.com/simonpenel/thirdkind/wiki).
-
-## Example 1
-
-Reconciled symbiote tree with associated gene trees:
-
-![Figure 8](https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example3_mapped_1.svg)
-
-Symbiote-host reconciliation plus mapped gene transfers:
-![Figure 9](https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example3_mapped_2.svg)
-
-Host tree with associated gene trees:
-![Figure 10](https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example3_mapped_3.svg)
-
-
-## Example 2
-
-Reconciled symbiote trees with associated gene trees:
-![Figure 11](
-https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example4_mapped_1.svg)
-
-
-Symbiote-host reconciliation plus mapped gene transfers:
-![Figure 12](
-https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example4_mapped_2.svg)
-
-
-Host tree with associated gene trees:
-![Figure 13](
-https://raw.githubusercontent.com/simonpenel/thirdkind/abfb9e6a28d03860bea43b52312dc706554fd53d/output_examples/thirdkind_example4_mapped_3.svg)
-
+For output examples, please see the thirdkind home page  https://github.com/simonpenel/thirdkind/wiki
 
 
 # Default options
