@@ -188,8 +188,9 @@ See Rust documentation : https://docs.rs/light_phylogeny/
 
 # Output examples
 
-For output examples, please see the thirdkind home page  https://github.com/simonpenel/thirdkind/wiki
+For output examples, please see the thirdkind home page  https://github.com/simonpenel/thirdkind/wiki.
 
+It will gives you an idea of the various options.
 
 # Default options
             gene_internal:false [display internal node in gene trees]
