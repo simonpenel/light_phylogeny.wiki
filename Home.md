@@ -154,6 +154,14 @@ fn main() {
     println!("OK.");
 }
 ```
+Initial tree:
+
+![Initial tree](https://raw.githubusercontent.com/simonpenel/light_phylogeny/refs/heads/master/examples/modify_tree_ini.svg)
+
+Modified tree:
+
+![modified tree](https://raw.githubusercontent.com/simonpenel/light_phylogeny/refs/heads/master/examples/modify_tree_mod.svg)
+
 # Code Examples
 
 You may try the codes in the 'examples' directory:
